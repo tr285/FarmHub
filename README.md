@@ -1,4 +1,4 @@
-FarmHub 🌱
+ FarmHub 🌱
 FarmHub is a frontend marketplace concept that connects local farmers and kirana stores with customers. It showcases fresh groceries, product categories, farmer profiles, shopping cart, authentication, and contact information through a responsive multi-page interface.
 
 Features
